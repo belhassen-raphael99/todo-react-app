@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="React 19" src="https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61dafb">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-build-20232a?style=flat-square&logo=vite&logoColor=ffd028">
-  <img alt="No dependencies" src="https://img.shields.io/badge/state-useState%20%2B%20useEffect-20232a?style=flat-square">
+  <img alt="State: useState + useEffect" src="https://img.shields.io/badge/state-useState%20%2B%20useEffect-20232a?style=flat-square">
 </p>
 
 ---
@@ -51,8 +51,8 @@ The application follows a modular component structure to ensure separation of co
 
 *   **Add Tasks**: Users can add new to-do items. Validation prevents adding empty tasks.
 *   **Toggle Completion**: Tasks can be marked as active or completed interactively.
-*   **Edit Tasks**: Double-click (or use the UI) to edit an existing task's text inline.
-*   **filters**: dynamic filtering to show "All", "Active", or "Completed" tasks.
+*   **Edit Tasks**: Double-click a task to edit its text inline.
+*   **Filters**: dynamic filtering to show "All", "Active", or "Completed" tasks.
 *   **Data Persistence**: Logic automatically saves tasks to the browser's **LocalStorage**, ensuring data survives page reloads.
 *   **Task Counter**: Real-time display of the number of active tasks remaining.
 *   **Clear Completed**: "One-click" cleanup of all finished tasks.
@@ -63,10 +63,10 @@ The application follows a modular component structure to ensure separation of co
 *   **Build Tool**: Vite
 *   **Styling**: CSS Modules (Scoped styling for components)
 *   **State Management**: React `useState` & `useEffect` (No external libraries)
-*   **persistence**: LocalStorage API
+*   **Persistence**: LocalStorage API
 
 ## 🐛 Known Limitations / Bugs
 
-*   **identified** Data persistence relies on browser LocalStorage, meaning data is not shared across devices and will be lost if the browser cache is cleared.
+*   Data persistence relies on browser LocalStorage, meaning data is not shared across devices and will be lost if the browser cache is cleared.
 
 
